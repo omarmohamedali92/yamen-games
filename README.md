@@ -1,6 +1,6 @@
-# ألعاب يامن
+# عالم يامن
 
-ألعاب تعليمية للأطفال من غير إعلانات. تشتغل من غير نت بعد أول فتح.
+ألعاب وتعليم وقصص الأنبياء للأطفال من غير إعلانات. بيشتغل من غير نت بعد أول فتح، وكل لعبة 3D أو قصة محتاجة نت أول مرة بس.
 
 Pictures: Noto Emoji (Apache 2.0). Fonts: Lalezar, Baloo Bhaijaan 2 (SIL OFL 1.1).
 Arabic letter name ظ and the sounds ح ذ ض ط ظ ع: recorded by Elsanussi Mneina, [arabic-alphabet-audio-speller](https://github.com/elsanussi-s-mneina/arabic-alphabet-audio-speller-html-js) (MIT, notice in `voice.js`).
@@ -12,3 +12,5 @@ Arabic letter name ظ and the sounds ح ذ ض ط ظ ع: recorded by Elsanussi Mn
 - Car: "Car Concept", © 2024 Darmstadt Graphics Group GmbH, by Eric Chadwick, [glTF Sample Assets](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Changed: interior, logos and textures removed, fewer polygons, new colours.
 - People: made from the [MakeHuman](https://github.com/makehumancommunity/makehuman) base mesh (CC0).
 - Water ripples: three.js examples (MIT).
+
+Films in `v1/`: made for this site, no prophet or angel is shown. Skies, places, materials and models from [Poly Haven](https://polyhaven.com) (CC0), animal shapes from Noto Emoji (Apache 2.0), rendered with three.js. The narration is a computer voice; the wind, rain and wave sounds are generated.

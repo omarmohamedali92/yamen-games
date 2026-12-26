@@ -15,4 +15,4 @@ Arabic letter name ظ and the sounds ح ذ ض ط ظ ع: recorded by Elsanussi Mn
 
 Films in `v1/`: made for this site, no prophet or angel is shown. Skies, places, materials and models from [Poly Haven](https://polyhaven.com) (CC0), animal shapes from Noto Emoji (Apache 2.0), rendered with three.js. The narration is a computer voice; the wind, rain and wave sounds are generated.
 
-Big games in `g1/`: characters, trains, buildings, trees and items by [Kenney](https://kenney.nl) (CC0), recoloured. Crab, bee and goblin: [Quaternius](https://quaternius.com) (CC0). Coin, jump, landing and crash sounds: [Starter Kit 3D Platformer](https://github.com/KenneyNL/Starter-Kit-3D-Platformer) © Kenney (MIT, notice in `g1/snd.js`). The music is made for this site.
+Big games in `g1/`: characters, karts, trains, buildings, trees and items by [Kenney](https://kenney.nl) (CC0), recoloured. Crab, bee and goblin: [Quaternius](https://quaternius.com) (CC0). Coin, jump, landing and crash sounds: [Starter Kit 3D Platformer](https://github.com/KenneyNL/Starter-Kit-3D-Platformer) © Kenney (MIT, notice in `g1/snd.js`). The music is made for this site.
